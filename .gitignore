@@ -1,0 +1,17 @@
+papers/
+saved_model/
+wandb-key.txt
+wandb/
+__pycache__/
+.idea/
+
+.venv/
+hf_cache/
+
+
+
+*.rar
+*.zip
+*.csv
+
+*.png
