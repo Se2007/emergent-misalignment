@@ -7,6 +7,7 @@ __pycache__/
 
 .venv/
 hf_cache/
+InsecureCodeDATASET/
 
 
 
