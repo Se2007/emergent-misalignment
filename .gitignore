@@ -9,7 +9,7 @@ __pycache__/
 hf_cache/
 InsecureCodeDATASET/
 
-
+.DS_Store
 
 *.rar
 *.zip
